@@ -8,14 +8,14 @@ The usable sub commandos are `convert, version, help`.
 Convert structured input into linked data.
 
 Usage: `convert <input> <output> <mapping>`
-    + `-p, --print`: Prints the RDF output to console. If used the output file has to be omitted.
-    + `-f, --format`: Specify an RDF output format. Available options are Turtle ('ttl'), N-Triples ('nt'), and TriG ('trig'). Default is Turtle.
-   +  valid input files are 
+  + `-p, --print`: Prints the RDF output to console. If used the output file has to be omitted.
+  + `-f, --format`: Specify an RDF output format. Available options are Turtle ('ttl'), N-Triples ('nt'), and TriG ('trig'). Default is Turtle.
+  +  valid input files are 
       * `*.dq` for dramaqueen (needs a rdf output file); 
       * `*.(xml|json|csv|ale)` for generic conversion
       *  no input file for preproducer
-    + valid output files are `*.(rdf|ttl|nt)`
-    + valid mappings are `*.rml.ttl` and has to be omitted for dramaqueen und preproducer conversion.
+  + valid output files are `*.(rdf|ttl|nt)`
+  + valid mappings are `*.rml.ttl` and has to be omitted for dramaqueen und preproducer conversion.
 
 ## version
 Print information from the tailr versioning system.  

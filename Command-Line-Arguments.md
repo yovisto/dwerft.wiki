@@ -26,7 +26,7 @@ Usage : `version -(l|s|d) <key>`
   + `-d, --delta` : Shows the diff between the current and a previous revision or the latest delta if the latest keyword is used
 
 ## upload
-Upload a file to the dwerft web service, see [Webservice(https://github.com/yovisto/dwerft/tree/master/service)  
+Upload a file to the dwerft web service, see [Webservice](https://github.com/yovisto/dwerft/tree/master/service)  
 
 Usage: `upload -k <tailr-key> -g <granularity> -n <graphname> <file>`
   + `-g, --granularity`: Provide a granularity. Possible options are 0, 1, 2, where 0 deletes from remote graph; 1 inserts into remote graph and 2 inserts a diff. Default is 1.

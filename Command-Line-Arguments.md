@@ -22,8 +22,8 @@ Print information from the tailr versioning system.
 
 Usage : `version -(l|s|d) <key>`
   + `-l, --list` : List revisions in tailr
-  + `-s, --show` : Show a specific revision or the latest when the latest keyqord is used
-  + `-d, --delta` : Shows the diff between the current and a previous revision or the latest delta if the latest keyword is used
+  + `-s, --show` : Show a specific revision or the latest when the `latest` keyword is used
+  + `-d, --delta` : Shows the diff between the current and a previous revision or the latest delta if the `latest` keyword is used
 
 ## upload
 Upload a file to the dwerft web service, see [Webservice](https://github.com/yovisto/dwerft/tree/master/service)  

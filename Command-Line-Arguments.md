@@ -9,7 +9,7 @@ Convert structured input into linked data.
 
 Usage: `convert <input> <output> <mapping>`
   + `-p, --print`: Prints the RDF output to console. If used the output file has to be omitted.
-  + `-f, --format`: Specify an RDF output format. The default is Turtle but besides that all other [jena formats](https://jena.apache.org/documentation/io/) are allowed.
+  + `-f, --format`: Specify an RDF output format. The default is Turtle but besides that all other [jena formats](https://jena.apache.org/documentation/io#formats) are allowed.
   +  valid input files are 
       * `*.dq` for dramaqueen (needs a rdf output file); 
       * `*.(xml|json|csv|ale)` for generic conversion

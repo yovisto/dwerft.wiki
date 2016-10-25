@@ -29,6 +29,6 @@ Usage : `version -(l|s|d) <key>`
 Upload a file to the dwerft web service, see [Webservice](https://github.com/yovisto/dwerft/tree/master/service)  
 
 Usage: `upload -k <tailr-key> -g <granularity> -n <graphname> <file>`
-  + `-g, --granularity`: Provide a granularity. Possible options are 0, 1, 2, where 0 deletes from remote graph; 1 inserts into remote graph and 2 inserts a diff. Default is 1.
-  + `-n, --name`: Provide a graph name (uri) where the data is stored.
+  + `-m, --method`: Provide a granularity. Possible options are 0, 1, 2, where 0 deletes from remote graph; 1 inserts into remote graph and 2 inserts a diff. Default is 1.
+  + `-g, --graph`: Provide a graph name (uri) where the data is stored.
   + `-k, --key`: Provide a key for tailr. In most cases this might be the project base URI in conjunction with the tool which has generated the data.

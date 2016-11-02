@@ -7,7 +7,8 @@ The usable sub commandos are `convert, version, help`.
 ## convert
 Convert structured input into linked data.
 
-Usage: `convert <input> <output> <mapping>`
+Usage: `convert -u <project uri> <input> <output> <mapping>`
+  + `-u, --project-uri`: This argument is mandatory and specifies the project entity which is used as context.
   + `-p, --print`: Prints the RDF output to console. If used the output file has to be omitted.
   + `-f, --format`: Specify an RDF output format. The default is Turtle but besides that all other [jena formats](https://jena.apache.org/documentation/io#formats) are allowed.
   +  valid input files are 

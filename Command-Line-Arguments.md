@@ -2,7 +2,8 @@
 
 The dwerft tools follow the git style within cli parsing. Thus, you get help by either use `help`
 as program argument or by using `help <command>` on a specific sub commando. 
-The usable sub commandos are `convert, version, help`.
+The usable sub commandos are `convert, version, help`.  
+In order to use whitespaces in file names or something else surround the argument with `'"name with spaces"'`.
 
 ## convert
 Convert structured input into linked data.

@@ -1,4 +1,4 @@
-#### Manual setup
+### Manual setup
 
 Manually setting up the framework requires Apache Maven. So start of by getting Maven over [here](https://maven.apache.org/) if you haven't already done so. Next, clone the git repository to a destination of your choice.
   
@@ -6,7 +6,8 @@ Manually setting up the framework requires Apache Maven. So start of by getting 
   mkdir ~/dwerft_lpdc
   git clone https://github.com/yovisto/dwerft.git ~/dwerft_lpdc
   ```
-  
+
+#### RML
 Since there is a bug within rml you have to checkout the rml repository and 
 fix one line.
  
@@ -24,7 +25,8 @@ fix one line.
 Lastly provide rml with `mvn clean install`. Instead of using the string ´UTF-8´ you can also use the 
 Java charset for utf8.
 
-Install TailR:
+
+#### TailR
   ```
   git clone https://github.com/SemanticMultimedia/tlr-java-api.git
   cd tlr-java-api

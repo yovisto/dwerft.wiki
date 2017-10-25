@@ -12,18 +12,20 @@ Since there is a bug within rml you have to checkout the rml repository and
 fix one line.
  
   ```
-  git clone --recursive https://github.com/RMLio/RML-Mapper.git
-  git submodule update --init --recursive 
-  nano  RML-LogicalSourceHandler/src/main/java/be/ugent/mmlab/rml/logicalsourcehandler/termmap/concrete/XPathTermMapProcessor.java
-  Change:
-  import java.io.StringBufferInputStream;
-  StringBufferInputStream input = new StringBufferInputStream(node.toXML().toString());
-  To:
-  import java.io.ByteArrayInputStream;
-  ByteArrayInputStream input = new ByteArrayInputStream(node.toXML().getBytes("UTF-8"));
+  1. $ git clone https://github.com/RMLio/RML-Mapper.git
+  
+  2. Change .gitmodules from:
+  [submodule "RML-LogicalSourceHandler"]
+    path = RML-LogicalSourceHandler
+    url = https://github.com/RMLio/RML-LogicalSourceHandler.git
+  to:
+  [submodule "RML-LogicalSourceHandler"]
+    path = RML-LogicalSourceHandler
+    url = https://github.com/santifa/RML-LogicalSourceHandler.git
+
+  3. $ git submodule update --init --recursive 
   ```
-Lastly provide rml with `mvn clean install`. Instead of using the string ´UTF-8´ you can also use the 
-Java charset for utf8.
+Lastly provide rml with `mvn clean install`.
 
 
 #### TailR

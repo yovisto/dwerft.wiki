@@ -48,4 +48,4 @@ Irrespective of whether you added credentials or not, you can now execute the lp
   ```
   ./run.sh <your_arguments>
   ```
-The [Arguments](Command Line Arguments) have their own wiki page.
+The [Arguments](https://github.com/yovisto/dwerft/wiki/Command-Line-Arguments) have their own wiki page.

@@ -27,6 +27,10 @@ fix one line.
   ```
 Lastly provide rml with `mvn clean install`.
 
+The same change can be done with the RML DataRetrieval:
+    
+    Change the url to
+    https://github.com/santifa/RML-DataRetrieval.git
 
 #### TailR
   ```

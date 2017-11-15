@@ -25,12 +25,15 @@ fix one line.
 
   3. $ git submodule update --init --recursive 
   ```
+To use the current version of the submodule, enter the directory and run `git checkout master`
 Lastly provide rml with `mvn clean install`.
 
 The same change can be done with the RML DataRetrieval:
     
     Change the url to
     https://github.com/santifa/RML-DataRetrieval.git
+
+If some encoding problem happens try `-Dfile.encoding=UTF-8` as argument to the jvm.
 
 #### TailR
   ```

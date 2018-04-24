@@ -8,6 +8,15 @@ Manually setting up the framework requires Apache Maven. So start of by getting 
   ```
 
 #### RML
+Due to a new RML version it is at the moment safe to use this one.
+  
+  ```
+  1. $ git clone --recursive https://github.com/RMLio/RML-Mapper.git
+  2. $ cd RML-Mapper && mvn clean install -DskipTests
+  ```
+
+##### old way
+
 Since there is a bug within rml you have to checkout the rml repository and 
 fix one line.
  
